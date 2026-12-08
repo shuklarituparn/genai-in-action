@@ -1,0 +1,34 @@
+=== 1. Plain call ===
+Vector embeddings are numerical representations of words, phrases, or data points as vectors in a high-dimensional space, capturing semantic or contextual relationships. They enable machines to understand and process language or data by transforming discrete elements into continuous, interpretable forms.
+
+=== 2. Same question, with a system prompt ===
+Vector embeddings are like a recipe where each word is a mix of ingredients that show how it's similar to others. Just like a recipe's ingredients determine the dish, embeddings use numbers to show relationships between words.
+
+=== 3. Streaming ===
+Here are three key uses of Large Language Models (LLMs) in a university setting:
+
+1. **Academic Support and Personalized Learning**:  
+   - LLMs can generate study materials, create customized practice questions, and offer adaptive learning recommendations. For example, they assist students in understanding complex concepts, provide real-time feedback on essays, or tailor explanations to individual learning styles.
+
+2. **Research and Analysis Assistance**:  
+   - LLMs help researchers by summarizing vast literature, identifying trends in academic papers, or drafting hypotheses. They can also automate tasks like data interpretation, citation generation, or even draft sections of papers, accelerating the research process across disciplines like humanities, social sciences, and STEM.
+
+3. **Administrative Efficiency and Student Engagement**:  
+   - LLMs can streamline operations by automating tasks such as answering student inquiries (e.g., course details, deadlines), managing schedules, or providing virtual advising. They also support language translation for international students or create interactive tools for campus orientation. 
+
+These applications enhance education, research, and operational efficiency while reducing workload for faculty and staff.
+
+=== 4. Structured output (JSON) ===
+{
+  "sentiment": "positive",
+  "praise": [
+    "course was great",
+    "lecturer explained things clearly"
+  ],
+  "complaints": [
+    "labs were too long",
+    "cluster was down twice"
+  ],
+  "would_recommend": true
+}
+Complaints found: 2

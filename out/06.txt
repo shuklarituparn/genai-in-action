@@ -1,0 +1,10 @@
+7 chunks stored in ./chroma_db
+
+Q: How many students used the tutor and what happened to exam pass rates?
+A: The number of students who used the tutor at least once is 318 out of 412 enrolled students [1]. Exam pass rates increased from 71 percent in spring 2025 to 78 percent in spring 2026. Among students who used the tutor for at least eight weeks, the pass rate was 88 percent, compared to 69 percent for those who never used it [2].
+   retrieved chunks: [2, 1, 3] 
+
+Q: How much did the pilot cost per student?
+A: The pilot cost approximately $15.50 per active student for the semester [5].
+   retrieved chunks: [5, 0, 4] 
+

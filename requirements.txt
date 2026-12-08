@@ -1,0 +1,9 @@
+openai>=1.40
+numpy
+pypdf
+pydantic>=2
+streamlit
+langchain>=1.0
+langchain-openai
+langchain-chroma
+langchain-text-splitters

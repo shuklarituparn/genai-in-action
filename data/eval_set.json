@@ -1,0 +1,12 @@
+[
+  {"question": "How many enrolled students were in the course?", "must_include": ["412"]},
+  {"question": "How many students used the tutor at least once?", "must_include": ["318"]},
+  {"question": "What was the exam pass rate in spring 2026?", "must_include": ["78"]},
+  {"question": "What share of sampled tutor answers contained an error?", "must_include": ["6.4"]},
+  {"question": "What was the total cost of the pilot in US dollars?", "must_include": ["4,930"]},
+  {"question": "For how many hours was the tutor unavailable during the semester?", "must_include": ["19"]},
+  {"question": "How many students answered the survey?", "must_include": ["203"]},
+  {"question": "Does the working group recommend a faculty-wide rollout now?", "must_include": ["not"]},
+  {"question": "Who is the dean of the faculty?", "must_refuse": true},
+  {"question": "Which LLM provider was used for the tutor?", "must_refuse": true}
+]

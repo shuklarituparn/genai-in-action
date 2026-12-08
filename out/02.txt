@@ -1,0 +1,23 @@
+Indexing data/sample_report.txt ...
+7 chunks indexed.
+
+Q: How many students used the tutor and what happened to exam pass rates?
+A: The number of students who used the tutor at least once is 318 out of 412 enrolled students [1]. Exam pass rates increased from 71 percent in spring 2025 to 78 percent in spring 2026 [2]. Among students who used the tutor for at least eight weeks, the pass rate was 88 percent, compared to 69 percent for those who never used it [2]. The faculty cautioned that this difference does not prove a causal effect, as motivated students were more likely to use the tutor regularly [2].
+   retrieved: [2] 0.82, [1] 0.73, [3] 0.69
+
+Q: What were the main problems found during the pilot?
+A: The main problems found during the pilot included:  
+1. **Incorrect answers**: 22 percent of students reported that the tutor gave at least one answer that was wrong [3].  
+2. **Misclassification of questions**: The most frequent complaint was that the tutor refused to help with allowed questions because it classified them as requests for full solutions [3].  
+
+These issues highlight flaws in the tutor's accuracy and its handling of permitted queries.
+   retrieved: [3] 0.59, [6] 0.58, [5] 0.54
+
+Q: How much did the pilot cost per student?
+A: The pilot cost approximately $15.50 per active student for the semester [5].
+   retrieved: [5] 0.81, [0] 0.61, [6] 0.61
+
+Q: Who won the 2026 football world cup?
+A: The document does not say.
+   retrieved: [2] 0.41, [0] 0.38, [6] 0.34
+

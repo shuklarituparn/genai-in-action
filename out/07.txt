@@ -1,0 +1,23 @@
+  tool call: search_arxiv({'query': 'LLM tutor educational outcomes pass rates'})
+  tool call: search_documents({'query': 'AI tutor pilot pass rate improvement'})
+
+The internal pilot report and arXiv papers provide partial consistency on LLM tutoring impacts, but with important caveats:
+
+**Internal Report Findings** (from university documents):  
+- Pass rates increased from 71% to 78% with tutor use, with 88% pass rate for students using the tutor ≥8 weeks vs. 69% for non-users.  
+- **Recommendations**: Add material retrieval, block full solutions, and run controlled comparisons (aligns with arXiv insights).  
+- **Limitation**: Correlation ≠ causation — motivated students may have driven both tutor use and better outcomes.  
+
+**ArXiv Papers** (external evidence):  
+1. **"Student Log-Data from a Randomized Evaluation..."** (2018) highlights methodological challenges in attributing outcomes to educational tech, emphasizing the need for controlled experiments and causal analysis. This aligns with the internal report's call for controlled comparisons.  
+2. **"Exploring LLMs for Predicting Tutor Strategy..."** (2025) shows that tutor strategies significantly affect student outcomes, supporting the internal observation that tutor design impacts results. However, this paper does not directly address pass rates.  
+
+**Key Consistency**: Both internal data and the 2025 arXiv paper suggest that tutor design (e.g., hint-based vs. solution-based) influences outcomes. The 2018 paper reinforces the need for rigorous causal analysis, which the internal report already recommends.  
+
+**Critical Checks Before Scaling**:  
+1. **Causality**: Ensure the pilot accounts for self-selection (e.g., motivated students using the tutor).  
+2. **Implementation**: Verify the tutor adheres to guidelines (e.g., no full solutions, cites materials).  
+3. **Controlled Testing**: Use randomized control trials to isolate the tutor's effect.  
+4. **Data Quality**: Monitor usage patterns and correlate with outcomes systematically.  
+
+**Weakness**: The internal report lacks statistical rigor (no p-values, sample size details), and the 2025 arXiv paper focuses on strategy prediction rather than pass rates. Further research is needed to confirm causality.

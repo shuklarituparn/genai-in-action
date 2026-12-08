@@ -1,0 +1,31 @@
+AI Tutor Pilot: End of Semester Report
+Faculty of Computer Science, Spring Semester 2026
+(Fictional document written for teaching purposes. All numbers are invented.)
+
+1. Overview
+
+The faculty ran a one-semester pilot of an LLM-based tutor in the first-year course "Introduction to Programming". The tutor was available through a web chat and answered questions about lecture material, homework and past exam problems. It was instructed never to give complete homework solutions and to answer with hints and guiding questions instead.
+
+2. Participation
+
+Out of 412 enrolled students, 318 used the tutor at least once, and 141 used it in at least eight different weeks. In total the tutor received 27,450 messages. Usage peaked in the three days before each homework deadline, when about 40 percent of all messages were sent. The most common topics were recursion, pointers and debugging of runtime errors.
+
+3. Learning outcomes
+
+The exam pass rate in the course rose from 71 percent in spring 2025 to 78 percent in spring 2026. Among students who used the tutor in at least eight weeks the pass rate was 88 percent, compared with 69 percent among students who never used it. The faculty warns that this difference is not proof of a causal effect, because motivated students were more likely to use the tutor regularly. Average homework scores did not change in a meaningful way: 7.9 out of 10 in 2025 and 8.0 out of 10 in 2026.
+
+4. Student feedback
+
+A survey was answered by 203 students. 74 percent said the tutor helped them understand the material, and 81 percent valued that it was available at night. 22 percent reported that the tutor gave at least one answer that was wrong. The most frequent complaint was that the tutor refused to help with questions that were allowed, because it classified them as requests for a full solution.
+
+5. Problems found
+
+Teaching assistants manually checked a random sample of 500 tutor answers. 6.4 percent contained a factual or code error, and 1.8 percent revealed a complete homework solution in spite of the instructions. Two students were found to have extracted solutions by asking the tutor to "translate" a solution into another programming language. The tutor was unavailable for a total of 19 hours during the semester, including 7 hours on the evening before the second homework deadline.
+
+6. Cost
+
+The total cost of the pilot was 4,930 US dollars: 3,180 dollars for model API usage, 950 dollars for hosting and 800 dollars for teaching assistant time spent on reviewing answers. This is about 15.50 dollars per active student for the semester. Roughly 60 percent of the API cost came from long conversations in which the whole history was sent again with every message.
+
+7. Recommendations
+
+The working group recommends extending the pilot to two more first-year courses in the autumn semester, under three conditions. First, add retrieval over the official course materials so that answers cite the lecture notes. Second, add an automatic check that blocks answers containing complete homework solutions. Third, run a controlled comparison between seminar groups with and without the tutor, so that the effect on exam results can be measured properly. The group does not recommend a faculty-wide rollout before these results are available.

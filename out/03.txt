@@ -1,0 +1,21 @@
+Question: Our pilot of an LLM tutor improved pass rates. Is that consistent with published research on LLM tutoring? What should we check before scaling up? 
+
+  step 1: search_arxiv({'query': 'LLM tutoring effectiveness education'})
+  step 1: search_documents({'query': 'LLM tutor pilot pass rates'})
+
+The internal report shows a 7% absolute increase in pass rates (71% → 78%) with the LLM tutor, and a 19-point difference between frequent users (88%) and non-users (69%). This aligns with the **arXiv paper** *"Advancing Education through Tutoring Systems"* (2025), which states that AI tutors can "bridge learning gaps by delivering personalized instruction" (abstract). However, the internal report cautions that **correlation ≠ causation**, as motivated students may have disproportionately used the tutor—a concern also raised in the paper's call for "controlled comparisons" (internal report's recommendation #3).
+
+### Key recommendations from the internal report (internal):
+1. **Prevent solution leakage**: Block answers containing complete homework solutions (internal recommendation #2).
+2. **Causal validation**: Run controlled experiments comparing groups with/without the tutor (internal recommendation #3).
+3. **Material integration**: Ensure answers cite official course materials (internal recommendation #1).
+
+### Published research support (arXiv paper):
+- The paper emphasizes that "ITS [Intelligent Tutoring Systems] leverage AI models... to provide precise cognitive support," which matches the LLM tutor's design. However, it does **not explicitly mention pass rates** or educational outcomes, so the connection remains indirect.
+
+### What to check before scaling:
+1. **Causality**: Use randomized controlled trials to isolate the tutor's impact (as recommended in both the internal report and the arXiv paper).
+2. **Solution integrity**: Implement safeguards to prevent full solution disclosure (internal recommendation #2).
+3. **Content alignment**: Ensure the tutor's responses are tightly integrated with official course materials (internal recommendation #1).
+
+The internal findings are consistent with the general claims of AI tutoring efficacy in the arXiv paper, but specific pass-rate data from the paper is absent. The internal report's caution about selection bias is critical for scaling.
